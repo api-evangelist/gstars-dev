@@ -72,15 +72,102 @@ GStars.dev provides an independent index of GitHub repositories, ranking them by
 
 Everything profiled for GStars is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/gstars-dev/](https://apis.io/providers/gstars-dev/)** — or go straight to one of the APIs or properties below.
 
+### APIs (4)
+
+- [GStars Categories API](https://apis.io/apis/gstars-dev/gstars-dev-categories-api/) — The Categories API from GStars, for categories.
+- [GStars Repo API](https://apis.io/apis/gstars-dev/gstars-dev-repo-api/) — The Repo API from GStars, for repo.
+- [GStars Repositories API](https://apis.io/apis/gstars-dev/gstars-dev-repositories-api/) — The Repositories API from GStars, for repositories.
+- [GStars Trending API](https://apis.io/apis/gstars-dev/gstars-dev-trending-api/) — The Trending API from GStars, for trending.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [GStars Agentic Access](https://apis.io/agentic-access/gstars-dev/gstars-dev-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Gstars Dev Context](https://apis.io/jsonld/gstars-dev/gstars-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [GStars API Rules](https://apis.io/rules/gstars-dev/gstars-dev-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [GStars Domain Security](https://apis.io/security/gstars-dev/gstars-dev-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [GStars Plans Pricing](https://apis.io/plans/gstars-dev/gstars-dev-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://gstars.dev/)
+- [Documentation](https://www.gstars.dev/c/docs)
+- [API reference](https://www.gstars.dev/c/swagger)
+- [Pricing](https://www.gstars.dev/pricing)
+- [Blog](https://www.gstars.dev/c/blog)
+- [Security](https://www.gstars.dev/c/security)
+- [Privacy policy](https://www.gstars.dev/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/gstars-dev/](https://apis.io/providers/gstars-dev/).
+**Kin Score 47.4** — developing · rubric 0.27.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 45.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 15.8 |
+| Developer ergonomics | 49.3 |
+| Access clarity | 40.0 |
+
+**Agent readiness 36.7** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gstars-dev/](https://apis.io/providers/gstars-dev/).
 
 ## How this profile is made
 
